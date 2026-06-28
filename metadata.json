@@ -1,0 +1,6 @@
+{
+  "name": "Facebook Auto Post & Comment Scheduler",
+  "description": "Automatically schedule photo and video posts with immediate automated comments on multiple Facebook Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

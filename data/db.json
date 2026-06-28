@@ -1,0 +1,92 @@
+{
+  "pages": [
+    {
+      "id": "1184365671426625",
+      "name": "Sức khỏe Là Vàng",
+      "accessToken": "EAAS0tZBNXD68BR2JcJDLlZClMfxMP4FrRx34BI3GOZCZAUgQheqFfZAHZA98HZA0ShZBZBq9UvnSkv1d2qLP7QgXKR4q363MpozlWz4w4TYOFEasOr3BiLtIRMNrH5Kb3e5jFNnWSUXmx9YAx3ZBEDKuEQyR02i3JKDuVVCyYVyMEuCgaAPOkCv4Sqdj4lCtnt3niWHFuIkxAZCGSyLZC5UEGqCZBQDhJuEmLrHmPGEEUu2bv",
+      "addedAt": "2026-06-27T17:10:02.697Z"
+    },
+    {
+      "id": "1192552743938376",
+      "name": "Ai Đồ",
+      "accessToken": "EAAS0tZBNXD68BRxvpwmKgU4BmTcGRq5vZB1iQZBmSDOeWwShClkiGZCvhe1Qlc2uWrapfJ1miZAQMeQ9sCMWuE4cl13tLh8WdSb78H1ejh5HMYEluD16c09smNQtSGZAXWFNHhqECt5YMVfjjChLiF3KqvKzROZCeKHIGNyH3pDx3l0caCoe8TjOGrKZBEiVpI88dJZAKif8nZBonmZC1V8khYdyTHHin8jtgompRcVmTEp",
+      "addedAt": "2026-06-27T17:10:37.326Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_1782580352884_6ps0j",
+      "pageId": "1192552743938376",
+      "pageName": "Ai Đồ",
+      "caption": "La plupart des gens ne savent pas que manger de l'ail cru à jeun a ce pouvoir... Voir plus\r\nPour continuer à recevoir mes recettes, il vous suffit de dire quelque chose… Merci !",
+      "mediaType": "image",
+      "mediaLocalPath": "/uploads/mediaFile-1782580352877-527928176.png",
+      "scheduledTime": "2026-06-27T17:13:00.000Z",
+      "commentText": "https://pictures7.chainityai.com/bienfaits-de-lail-a-jeun-2/",
+      "commentLink": "",
+      "status": "completed",
+      "createdAt": "2026-06-27T17:12:32.884Z",
+      "facebookPostId": "1192552743938376_122094960645385990",
+      "executedAt": "2026-06-27T17:13:40.000Z"
+    },
+    {
+      "id": "post_1782580315510_00wqk",
+      "pageId": "1184365671426625",
+      "pageName": "Sức khỏe Là Vàng",
+      "caption": "Le secret maison qui renforce votre vision et nettoie vos yeux de l'intérieur… peu de gens le connaissent.\r\nSi vous me lisez, offrez-moi un SALUT ou un MERCI.\r\nJe vous laisserai la recette complète dans le premier commentaire de cette photo.",
+      "mediaType": "image",
+      "mediaLocalPath": "/uploads/mediaFile-1782580315501-15025692.png",
+      "scheduledTime": "2026-06-27T17:13:00.000Z",
+      "commentText": "https://pictures7.chainityai.com/le-remede-maison-qui-renforce-votre-vision-et-purifie-vos-yeux-de-linterieur/",
+      "commentLink": "",
+      "status": "completed",
+      "createdAt": "2026-06-27T17:11:55.510Z",
+      "facebookPostId": "1184365671426625_122100606255373656",
+      "facebookCommentId": "122100606255373656_1781562196186106",
+      "executedAt": "2026-06-27T17:13:34.321Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_1782580414321_6f22o",
+      "postId": "post_1782580315510_00wqk",
+      "pageName": "Sức khỏe Là Vàng",
+      "scheduledTime": "2026-06-27T17:13:00.000Z",
+      "executedAt": "2026-06-27T17:13:34.321Z",
+      "status": "success",
+      "action": "Post & Comment Published",
+      "details": "Successfully published to page. Post ID: 1184365671426625_122100606255373656. Immediately commented on post with comment ID: 122100606255373656_1781562196186106."
+    },
+    {
+      "id": "log_1782580414149_cdz2m",
+      "postId": "post_1782580315510_00wqk",
+      "pageName": "Sức khỏe Là Vàng",
+      "scheduledTime": "2026-06-27T17:13:00.000Z",
+      "executedAt": "2026-06-27T17:13:34.149Z",
+      "status": "success",
+      "action": "Post & Comment Published",
+      "details": "Successfully published to page. Post ID: 1184365671426625_122100606321373656. Immediately commented on post with comment ID: 122100606321373656_2991021304562722."
+    },
+    {
+      "id": "log_1782579864021_7y4ml",
+      "postId": "post_1782579785994_llaab",
+      "pageName": "Pháp Test",
+      "scheduledTime": "2026-06-27T17:04:00.000Z",
+      "executedAt": "2026-06-27T17:04:24.021Z",
+      "status": "success",
+      "action": "Post & Comment Published",
+      "details": "Successfully published to page. Post ID: 1192552743938376_122094960645385990. Immediately commented on post with comment ID: 122094960645385990_2070215407205734."
+    },
+    {
+      "id": "log_1782579069910_d8bhd",
+      "postId": "post_1782578962986_m9p2f",
+      "pageName": "test",
+      "scheduledTime": "2026-06-27T16:51:00.000Z",
+      "executedAt": "2026-06-27T16:51:09.910Z",
+      "status": "failed",
+      "action": "Publishing Failed",
+      "details": "Error publishing post: Lỗi Token: Bạn đã nhập nhầm User Access Token thay vì Page Access Token! Facebook không cho phép đăng bài lên Trang bằng mã User Token cá nhân trực tiếp như vậy nữa. \n👉 ĐỂ SỬA LỖI: Trên trang Graph API Explorer, tại mục 'User or Page', bạn BẮT BUỘC phải bấm chọn đúng TRANG (Page) của bạn để lấy mã Page Token chuẩn, hoặc bật 'Chế độ chạy thử (Demo Mode)' ở mục Quản lý Fanpage để bỏ qua kiểm tra thực tế.",
+      "error": "Lỗi Token: Bạn đã nhập nhầm User Access Token thay vì Page Access Token! Facebook không cho phép đăng bài lên Trang bằng mã User Token cá nhân trực tiếp như vậy nữa. \n👉 ĐỂ SỬA LỖI: Trên trang Graph API Explorer, tại mục 'User or Page', bạn BẮT BUỘC phải bấm chọn đúng TRANG (Page) của bạn để lấy mã Page Token chuẩn, hoặc bật 'Chế độ chạy thử (Demo Mode)' ở mục Quản lý Fanpage để bỏ qua kiểm tra thực tế."
+    }
+  ]
+}
